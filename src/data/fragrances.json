@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "slug": "oud-wood",
+    "name": "Oud Wood",
+    "brand": "Tom Ford",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.1826.jpg",
+    "launchYear": 2007,
+    "ratingValue": 4.18,
+    "ratingCount": 11723,
+    "notes": ["rosewood", "cardamom", "Chinese pepper", "oud", "sandalwood", "vetiver", "tonka bean", "amber"],
+    "description": "A polished study in smoke and polished wood, softened by ambered warmth and the dry shimmer of spice.",
+    "url": "https://www.fragrantica.com/perfume/Tom-Ford/Oud-Wood-1826.html"
+  },
+  {
+    "id": 2,
+    "slug": "oud-wood-intense",
+    "name": "Oud Wood Intense",
+    "brand": "Tom Ford",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.46767.jpg",
+    "launchYear": 2017,
+    "ratingValue": 4.09,
+    "ratingCount": 3890,
+    "notes": ["angelica root", "cypress", "castoreum", "oud", "juniper", "ginger"],
+    "description": "Darker, animalic, and more nocturnal than the original, with cypress smoke and resinous oud pulling the composition inward.",
+    "url": "https://www.fragrantica.com/perfume/Tom-Ford/Oud-Wood-Intense-46767.html"
+  },
+  {
+    "id": 3,
+    "slug": "baccarat-rouge-540",
+    "name": "Baccarat Rouge 540",
+    "brand": "Maison Francis Kurkdjian",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.33519.jpg",
+    "launchYear": 2015,
+    "ratingValue": 3.86,
+    "ratingCount": 20847,
+    "notes": ["saffron", "jasmine", "amberwood", "ambergris accord", "fir resin", "cedar"],
+    "description": "Airy sugar, mineral amber, and luminous woods suspended in a red-gold haze that leaves a long, polished trail.",
+    "url": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Baccarat-Rouge-540-33519.html"
+  },
+  {
+    "id": 4,
+    "slug": "grand-soir",
+    "name": "Grand Soir",
+    "brand": "Maison Francis Kurkdjian",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.40816.jpg",
+    "launchYear": 2016,
+    "ratingValue": 4.37,
+    "ratingCount": 9154,
+    "notes": ["benzoin", "labdanum", "lavender", "tonka bean", "vanilla", "amber accord"],
+    "description": "An amber evening rendered in gold lacquer: dense benzoin, warm vanilla, and the quiet glow of labdanum on skin.",
+    "url": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Grand-Soir-40816.html"
+  },
+  {
+    "id": 5,
+    "slug": "portrait-of-a-lady",
+    "name": "Portrait of a Lady",
+    "brand": "Frederic Malle",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.10464.jpg",
+    "launchYear": 2010,
+    "ratingValue": 4.07,
+    "ratingCount": 10632,
+    "notes": ["rose", "patchouli", "black currant", "incense", "sandalwood", "benzoin", "musk"],
+    "description": "Velvet rose darkened with incense and patchouli, opulent yet precise, with a trailing shadow of fruit and resin.",
+    "url": "https://www.fragrantica.com/perfume/Frederic-Malle/Portrait-of-a-Lady-10464.html"
+  },
+  {
+    "id": 6,
+    "slug": "musc-ravageur",
+    "name": "Musc Ravageur",
+    "brand": "Frederic Malle",
+    "imageUrl": "https://fimgs.net/mdimg/perfume/375x500.1801.jpg",
+    "launchYear": 2000,
+    "ratingValue": 4.11,
+    "ratingCount": 7420,
+    "notes": ["bergamot", "lavender", "cinnamon", "amber", "vanilla", "musk", "sandalwood"],
+    "description": "A heated amber-musk with spice at the edges and a plush, skin-close dry-down that feels intimate rather than loud.",
+    "url": "https://www.fragrantica.com/perfume/Frederic-Malle/Musc-Ravageur-1801.html"
+  }
+]

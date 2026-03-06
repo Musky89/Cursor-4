@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+:root {
+  --bg-900: #080706;
+  --bg-800: #11100e;
+  --bg-700: #1a1815;
+  --line: #2a2621;
+  --text-1: #f2ebdd;
+  --text-2: #cfc4b2;
+  --text-3: #9a8f80;
+  --gold-1: #d6b06a;
+  --gold-2: #e8cca0;
+}
+
+@theme inline {
+  --color-bg-900: var(--bg-900);
+  --color-bg-800: var(--bg-800);
+  --color-bg-700: var(--bg-700);
+  --color-line: var(--line);
+  --color-text-1: var(--text-1);
+  --color-text-2: var(--text-2);
+  --color-text-3: var(--text-3);
+  --color-gold-1: var(--gold-1);
+  --color-gold-2: var(--gold-2);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg-900);
+  color: var(--text-1);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(214, 176, 106, 0.09), transparent 28%),
+    radial-gradient(circle at 85% 10%, rgba(120, 81, 39, 0.08), transparent 22%),
+    linear-gradient(180deg, #0b0a09 0%, #080706 48%, #0a0908 100%);
+  color: var(--text-1);
+  font-family: var(--font-body), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: rgba(214, 176, 106, 0.32);
+  color: var(--text-1);
+}
+
+.ambient-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.ambient-shell__veil {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 20% 8%, rgba(214, 176, 106, 0.08), transparent 18%),
+    radial-gradient(circle at 80% 14%, rgba(232, 204, 160, 0.05), transparent 18%),
+    radial-gradient(circle at 50% 100%, rgba(214, 176, 106, 0.05), transparent 30%);
+}
+
+.ambient-shell__vignette {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at center, transparent 55%, rgba(0, 0, 0, 0.36) 100%);
+}
+
+.page-shell {
+  margin-inline: auto;
+  max-width: 84rem;
+  padding-inline: 1.25rem;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: rgba(232, 204, 160, 0.86);
+}
+
+.editorial-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-3);
+  font-size: 0.74rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.editorial-kicker::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(214, 176, 106, 0.74), transparent);
+}
+
+.note-chip {
+  border: 1px solid rgba(214, 176, 106, 0.18);
+  background: rgba(17, 16, 14, 0.68);
+  color: var(--text-2);
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.quiet-input,
+.quiet-select {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid rgba(42, 38, 33, 0.95);
+  background: rgba(17, 16, 14, 0.84);
+  color: var(--text-1);
+  padding: 0.95rem 1.15rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 300ms ease, transform 300ms ease;
+}
+
+.quiet-input::placeholder {
+  color: var(--text-3);
+}
+
+.quiet-input:focus,
+.quiet-select:focus {
+  border-color: rgba(214, 176, 106, 0.62);
+  transform: scale(1.01);
+}
+
+.quiet-select {
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, rgba(232, 204, 160, 0.8) 50%),
+    linear-gradient(135deg, rgba(232, 204, 160, 0.8) 50%, transparent 50%);
+  background-position:
+    calc(100% - 1.5rem) calc(50% - 3px),
+    calc(100% - 1.1rem) calc(50% - 3px);
+  background-size: 7px 7px, 7px 7px;
+  background-repeat: no-repeat;
+}
+
+.prose-fragrance {
+  color: var(--text-2);
+  font-size: 1rem;
+  line-height: 2;
+}
+
+.prose-fragrance p {
+  margin: 0;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (min-width: 640px) {
+  .page-shell {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-shell {
+    padding-inline: 3rem;
+  }
+}
